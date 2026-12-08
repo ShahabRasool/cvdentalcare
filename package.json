@@ -1,0 +1,12 @@
+{
+  "name": "canyon-vista-dental-redesign",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i assets/css/input.css -o assets/css/style.css --minify",
+    "dev": "tailwindcss -i assets/css/input.css -o assets/css/style.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  }
+}
